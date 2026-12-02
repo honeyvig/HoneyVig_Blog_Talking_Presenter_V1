@@ -1,0 +1,1 @@
+The MP4 in this folder is a short synthetic preview created to demonstrate the layout. It uses a generic AI-generated presenter portrait and an offline test voice. It is not a lip-synced avatar. Use the app to generate a video from your own article and narration.
